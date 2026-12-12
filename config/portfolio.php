@@ -150,7 +150,7 @@ return [
         ],
 
         'resume' => [
-            'title' => 'resume.pdf', 'icon' => '📑', 'kind' => 'resume',
+            'title' => 'Kaiser_Zamora_CV.pdf', 'icon' => '📑', 'kind' => 'resume',
             'subtitle' => 'Kaiser T. Zamora · Tagum City, Davao del Norte · 0991 221 1044 (DITO)',
             'experience' => [
                 ['IT Specialist / Technical Staff (Library) — Virtual Services Staff', 'Aug 24, 2026 — Present', 'University of Southeastern Philippines – Tagum-Mabini Campus Library', [
@@ -188,7 +188,7 @@ return [
                     "University Assessment and Guidance Career's Group Guidance Session, UAGC USeP (Mar 8, 2024)",
                 ],
             ],
-            'pdf' => '/resume.pdf',
+            'pdf' => '/Kaiser_Zamora_CV.pdf',
         ],
 
         'contact' => [

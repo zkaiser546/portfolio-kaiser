@@ -52,7 +52,7 @@ Edit `config/portfolio.php`:
 
 To add a project: add `'p6' => [...]` under `files`, then add `['id' => 'p6']` in the tree.
 
-Put your real resume at `public/resume.pdf`.
+Put your real resume at `public/Kaiser_Zamora_CV.pdf`.
 
 ## Project structure
 

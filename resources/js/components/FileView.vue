@@ -205,7 +205,7 @@ const emit = defineEmits(['go']);
         <template v-else-if="file.kind === 'resume'">
             <div class="resume-head">
                 <div>
-                    <p class="eyebrow">resume.pdf</p>
+                    <p class="eyebrow">Kaiser_Zamora_CV.pdf</p>
                     <h1>Experience &amp; skills</h1>
                     <p class="mute">{{ file.subtitle }}</p>
                 </div>
