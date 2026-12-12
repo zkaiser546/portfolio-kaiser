@@ -42,6 +42,26 @@ php artisan serve
 php artisan test
 ```
 
+## Deployment — Cloudflare Pages
+
+Every push to `main` runs `.github/workflows/deploy.yml`:
+tests → build → `php artisan portfolio:export` (static `index.html` + `/api/portfolio` JSON) → deploy to Cloudflare Pages.
+
+The site goes live at `https://portfolio-kaiser.pages.dev` and never sleeps.
+
+Required repository secrets (GitHub → Settings → Secrets and variables → Actions):
+
+- `CLOUDFLARE_API_TOKEN` — API token with **Cloudflare Pages: Edit** permission
+- `CLOUDFLARE_ACCOUNT_ID` — shown in the Cloudflare dashboard sidebar
+
+Local static preview (mirrors production):
+
+```bash
+npm run build
+APP_URL=https://portfolio-kaiser.pages.dev php artisan portfolio:export
+npx serve public
+```
+
 ## Change your content
 
 Edit `config/portfolio.php`:
