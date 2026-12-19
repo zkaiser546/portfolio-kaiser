@@ -42,6 +42,15 @@ php artisan serve
 php artisan test
 ```
 
+## Static export (for shared hosting like InfinityFree)
+
+```bash
+npm run build
+APP_URL=https://kaiserzamora.page.gd php artisan portfolio:export
+```
+
+Writes `public/index.html`, `public/404.html` and `public/api/portfolio` (a static copy of the `/api/portfolio` JSON). Upload the whole `public/` folder to the host's `htdocs`.
+
 ## Change your content
 
 Edit `config/portfolio.php`:
